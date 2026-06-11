@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+unpacked_template/
+screenshots/
+*.pptx
+*.md
+!README.md
+64_backup_*.py
+leap_tree_dump.txt
